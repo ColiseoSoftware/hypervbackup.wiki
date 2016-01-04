@@ -4,3 +4,5 @@
 * Ouput in Zip format
 
 * Ouput in uncompressed format
+
+Ideas? Open an issue to discuss it.
