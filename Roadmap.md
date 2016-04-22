@@ -1,5 +1,5 @@
 ## v2.2
-**April 2016?**
+**Almost there**
 
 * Ouput in Zip format
 
@@ -10,6 +10,6 @@
 ## v2.3
 **September 2016?**
 
-An additional progress viewer to see what's happening when you launched the program from Windows Task Scheduler
+Better loggin options
 
 Ideas? Open an issue to discuss it.
