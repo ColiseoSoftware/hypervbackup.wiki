@@ -3,6 +3,8 @@
 
 * Fixed a bug when backing up all virtual machines
 
+* Ouput in Zip format
+
 * Restored CSV support
 
 * New DirectCopy option
