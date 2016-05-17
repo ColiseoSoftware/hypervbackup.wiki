@@ -9,8 +9,6 @@
 
 * Changed default compression level to 3
 
-* Compiled for 64 bits processors
-
 ***
 
 ## v2.1
