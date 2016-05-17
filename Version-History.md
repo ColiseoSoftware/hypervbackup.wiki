@@ -9,6 +9,21 @@
 
 ***
 
+## v2.2
+**May 17, 2016**
+
+* Fixed a bug when backing up all virtual machines
+
+* Restored CSV support
+
+* New DirectCopy option
+
+* Changed default compression level to 3
+
+* Compiled for 64 bits processors
+
+***
+
 ## v2.0
 **Oct 31, 2015**
 
