@@ -1,3 +1,8 @@
+## v3.0 BETA
+**May 2017**
+* Added loggin capabilites
+
+
 ## v2.2
 **May 17, 2016**
 
