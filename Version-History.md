@@ -1,6 +1,6 @@
 ## v3.0 BETA
 **May 2017**
-* Added loggin capabilites
+* Added logging capabilites
 
 
 ## v2.2
