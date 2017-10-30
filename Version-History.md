@@ -1,6 +1,10 @@
-## v3.0 BETA
-**May 2017**
+## v3.0
+**November 2017**
 * Added logging capabilites
+* Fixed out of memory bug
+* Replaced zip compression engine
+* Added better control of multithreading compression
+* Added option to execute a program on sucessful or failed backup
 
 
 ## v2.2
