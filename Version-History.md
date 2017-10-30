@@ -1,5 +1,5 @@
 ## v3.0
-**November 01, 2017**
+**October 30, 2017**
 * Added logging capabilites
 * Fixed out of memory bug
 * Replaced zip compression engine
